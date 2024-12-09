@@ -10,11 +10,11 @@ Servidor requeriro:
 
 Servidor WEB
 
-*servidor integrado con el IDE de NetBeans GlassFish 
+* servidor integrado con el IDE de NetBeans GlassFish 
 
 Base de Datos:
 
-*No se cuenta con base de datos, ya que los datos se almacenan en un archivo CSV.
+* No se cuenta con base de datos, ya que los datos se almacenan en un archivo CSV.
 
 ### Paquetes adicionales.
 
