@@ -2,7 +2,7 @@
 
 Estas ideas quedaron pendientes debido a limitaciones de tiempo o problemas técnicos encontrados durante el desarrollo. Por lo que en este apartado detallo esas funcionalidades y/o mejoras que están pendientes a implementar en futuras revisiones del proyecto. 
 
-### Requerimientos que se implementarán en un futuro.
+## Requerimientos que se implementarán en un futuro.
 
 Archivos con gráficas de Dashboard.
 - **Descripción**: Implementar la creación de un documento con todas las gráficas del Dashboard de los tickets generados al momento.
@@ -18,7 +18,7 @@ Notificaciones Automáticas.
 - **Objetivo**: Añadir integración con servicios de correo para notificaciones de tickets asignados
 
 
-### Requerimientos que quedaron pendientes.
+## Requerimientos que quedaron pendientes.
 
 Administración de usuarios.
 - **Descripción**: Implementación de roles de usuario como admin, soporte y consulta para segmentar permisos específicos. 
