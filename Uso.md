@@ -14,10 +14,10 @@ Tickets en Progreso: Los que ya están siendo atendidos.
 **Ve a la sección Gestión de Tickets en la barra superior.**
 
 * Llena el formulario:
-> Tipo de ticket: Requerimiento o Incidencia.
-> Descripción: Detalla el problema o solicitud.
-> Prioridad: Alta, Media o Baja.
-> Categoría: Define un área general para el ticket.
+1. Tipo de ticket: Requerimiento o Incidencia.
+1. Descripción: Detalla el problema o solicitud.
+1. Prioridad: Alta, Media o Baja.
+1. Categoría: Define un área general para el ticket.
 * Haz clic en Registrar Ticket. 
 
 ![image](https://github.com/user-attachments/assets/f7f26fe6-5b0f-40e6-9064-5846a4ea6cb6)
