@@ -21,3 +21,18 @@
 
 
 ### Configuración de los requerimientos.
+
+Para los requerimientos del proyecto. 
+
+Requisitos del Sistema
+
+1. Descarga e instala Java 22.0.2 desde el sitio oficial de Oracle o OpenJDK.
+1. Configura la variable de entorno JAVA_HOME apuntando a la carpeta donde instalaste Java.
+1. Descarga e instala NetBeans IDE 23 desde su sitio oficial.
+1. Durante la instalación, asegúrate de seleccionar la opción de GlassFish Server.
+1. GlassFish ya viene integrado con NetBeans si seleccionaste la opción al instalar.
+1. Configura un dominio predeterminado (domain1) en el servidor, que generalmente estará en el puerto 8080.
+1. El sistema utiliza un archivo CSV para almacenar los tickets.
+1. Necesitarás un navegador actualizado (como Google Chrome, Firefox, o Edge) para acceder a la interfaz del proyecto.
+1. Git: Si prefieres clonar el proyecto desde el repositorio.
+1. Excel (opcional): Para abrir y visualizar el archivo CSV en formato amigable.
