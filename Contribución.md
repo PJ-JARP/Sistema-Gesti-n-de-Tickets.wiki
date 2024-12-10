@@ -41,7 +41,7 @@ Desde NetBeans:
 ### Subir tu Branch a GitHub
 1. Ve a Team > Git > Remote > Push en NetBeans.
 1. Selecciona la branch que quieres subir y haz clic en Finish.
-1. Y puedes ir a comprobrar este commit en GitHub.
+1. Una vez que haya realizado este push puedes ir a comprobar este commit en GitHub.
 
 ### Crear un Pull Request y Merge
 Desde GitHub:
