@@ -38,10 +38,17 @@ Desde NetBeans:
 1. Cuando realices cambios dentro de tu branch utiliza las funciones de Git de NetBeans.
 1. Usa Team > Git > Commit en NetBeans para guardar los cambios localmente. Escribe un mensaje claro sobre qué has hecho (por ejemplo: "Agregada funcionalidad de descarga de CSV").
 
+![image](https://github.com/user-attachments/assets/614be2d8-8adf-4029-9453-8e660a607722)
+
+
 ### Subir tu Branch a GitHub
 1. Ve a Team > Git > Remote > Push en NetBeans.
 1. Selecciona la branch que quieres subir y haz clic en Finish.
 1. Una vez que haya realizado este push puedes ir a comprobar este commit en GitHub.
+
+![image](https://github.com/user-attachments/assets/77644e50-f7e5-4fdf-bdad-060d912f113d)
+
+
 
 ### Crear un Pull Request y Merge
 Desde GitHub:
@@ -49,4 +56,6 @@ Desde GitHub:
 1. Haz clic en el botón Compare & pull request.
 1. Escribe una descripción de los cambios que hiciste y envía el Pull Request.
 1. Si todo está en orden y dan el visto bueno, se procede a un merge de esta branch creada por tí. 
+
+![image](https://github.com/user-attachments/assets/d93858c9-8d62-4aff-9bb6-7ac4582e9d17)
 
