@@ -25,7 +25,8 @@ Base de Datos:
 
 ###  Versión de Java, etc.
 
-Java Development Kit (JDK) 22.0.0 
+para la creación de este proyecto se utilizó el "Java Development Kit (JDK) 22.0.0". 
+
 ![image](https://github.com/user-attachments/assets/57f6fa10-9d99-4fb4-9095-b3f138663f88)
 
 
