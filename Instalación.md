@@ -34,4 +34,57 @@ Este se descarga de manera automática como una opción dentro del IDE apache Ne
 
 ## ¿Cómo ejecutar pruebas manualmente?
 
+Preparar el ambiente local:
+
+* Asegúrate de que el servidor GlassFish esté corriendo en tu máquina.
+Nos vamos a nuestra aplicación alojada en nuestro IDE de NetBeans.
+Abrimos nuestro archivo index.html. 
+
+![image](https://github.com/user-attachments/assets/eb289d8e-b444-446a-877c-6aee144f04d1)
+
+Damos click en RUN project. 
+
+![image](https://github.com/user-attachments/assets/f65eb9cd-a19a-42ba-a9a9-76366728f40c)
+
+Se nos abrirá una ventana de nuestro Browser con el link: http://localhost:8080/test_netbeans_serverglassfish/index.html
+
+![image](https://github.com/user-attachments/assets/d4c8bc85-501c-4230-a81b-e8d7ebd90c80)
+
+Llenamos nuestros ticket
+
+![image](https://github.com/user-attachments/assets/a39fec40-7887-48b2-b1f7-4eb59ed32dae)
+
+Si nos vamos a la sección de Dashboard:
+
+* Confirma que las métricas se actualizan:
+* Tickets "Abiertos".
+* Tickets "En Progreso".
+* Verifica que las actividades recientes correspondan a las acciones realizadas.
+
+![image](https://github.com/user-attachments/assets/d5e19725-2a5f-4ac8-8b33-0825bdd0f419)
+
+Para descargar el reporte de ticket´s creados 
+
+* Dentro del Dashboard, haz clic en "Descargar Reporte".
+* Asegúrate de que el archivo tickets.csv se descargue.
+* Ábrelo en un editor de texto o Excel para confirmar que los datos coinciden con los tickets.
+
+![image](https://github.com/user-attachments/assets/802d1dcc-fe3b-4405-9730-9535d021f06b)
+
+![image](https://github.com/user-attachments/assets/6543e08a-771f-4079-8376-2a9a1fe404b0)
+
+
 ## ¿Como implementar la solución en producción en un ambiente local o en la nube como Heroku?
+
+### En un ambiente local
+Requisitos previos:
+
+* Instalación de GlassFish en el ambiente local.
+* Archivo WAR generado desde NetBeans o Maven.
+* Pasos de implementación:
+
+* Inicia el servidor GlassFish.
+* Despliega el archivo WAR:
+* Accede al panel de administración de GlassFish en http://localhost:4848/.
+* Ve a la pestaña Applications ---> Deploy.
+* Selecciona el archivo WAR generado en la carpeta target/ del proyecto. 
