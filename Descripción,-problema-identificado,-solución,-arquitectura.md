@@ -3,6 +3,9 @@
 * ### Descripción
 El proyecto es un Sistema de Gestión de Tickets y Dashboard diseñado para registrar, administrar, asignar y visualizar el estado de tickets de soporte técnico. Este sistema permite a los usuarios crear tickets de manera eficiente, asignarlos a ingenieros responsables y supervisar su progreso mediante métricas y actividades recientes mostradas en un dashboard.
 
+![image](https://github.com/user-attachments/assets/2fb89fc9-d033-43d5-9a50-0f976d4aca7a)
+
+
 * ### Problema identificado
 El problema principal identificado fue la falta de un sistema centralizado para gestionar tickets de soporte en la organización donde trabajo, provocando desorganización y falta de visibilidad de los tickets internos. 
  
