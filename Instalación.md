@@ -12,6 +12,8 @@ En caso de que no lo tengas, puedes instalarlo directamente desde este link: **h
 Es necesario tener NetBeans IDE 23: Ya instalado.
 En caso de que no lo tengas puedes descargarlo directamente desde este link: **https://netbeans.apache.org/front/main/download/nb23/**
 
+En caso de que tengas dudas para realizar la instalación y configuración de NetBeans te dejo un link del paso a paso con imágenes para realizar la instalación de una manera más intuitiva posible: https://www.grupocodesi.com/blog/instalar-netbeans.html
+
 ### Configuración del Ambiente
 * Configurar JAVA_HOME y PATH:
 * Configura la variable de entorno JAVA_HOME apuntando a la carpeta donde está instalado Java 22.0.2.
