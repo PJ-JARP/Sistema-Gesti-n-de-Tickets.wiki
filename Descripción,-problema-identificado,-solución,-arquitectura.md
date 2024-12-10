@@ -25,5 +25,5 @@ Proporciona un dashboard en tiempo real que muestra:
 El proyecto utiliza una arquitectura MVC con:
 
 * Frontend: HTML, CSS y JavaScript para la interfaz de usuario.
-* Backend: Java Servlets para la lógica de negocio y GlassFish como servidor de aplicaciones.
+* Backend: Java Servlets para la lógica y GlassFish como servidor de aplicaciones.
 * Persistencia: Archivos CSV para almacenar datos de tickets y actividades recientes.
