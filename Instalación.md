@@ -4,7 +4,8 @@
 
 Es recomendable tener instalado el SE Java 22.0.2: Ya instalado y configurado.
 
-Verifica la instalación con: java -version en la terminal.
+* Verifica la instalación con: java -version en la terminal.
+
 ![image](https://github.com/user-attachments/assets/8145d100-12ff-49fc-a86d-50ec341d3529)
 
 * En caso de que no lo tengas, puedes instalarlo directamente desde este link: **https://www.oracle.com/java/technologies/javase/jdk22-archive-downloads.html**
