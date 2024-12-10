@@ -4,9 +4,9 @@ Estas ideas quedaron pendientes debido a limitaciones de tiempo o problemas téc
 
 ### Requerimientos que se implementarán en un futuro.
 
-[Mejora]
-- **Descripción**:
-- **Objetivo**:
+Archivos con gráficas de Dashboard.
+- **Descripción**: Implementar la creación de un documento con todas las gráficas del Dashboard de los tickets generados al momento.
+- **Objetivo**: Tener una capa más de visualización y gestión sobre los tickets creados. 
 
 
 Personalización del Dashboard. 
