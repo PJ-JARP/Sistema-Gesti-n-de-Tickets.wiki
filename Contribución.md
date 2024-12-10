@@ -1,5 +1,5 @@
 # Guías para realizar la contribución con los usuarios. 
-### Te explico sobre las Branches principales. 
+### Branches principales. 
 
 Actualmente, se cuenta con dos branches principales, Develop y main. 
 
